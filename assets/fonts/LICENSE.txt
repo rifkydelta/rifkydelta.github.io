@@ -1,0 +1,9 @@
+Fonts bundled for the 3D credential pass (latin subsets, WOFF):
+
+- CormorantGaramond-600Italic.woff — Cormorant Garamond, Copyright (c) 2015 The Cormorant Project Authors.
+  Licensed under the SIL Open Font License, Version 1.1. https://openfontlicense.org
+- Lato-400.woff, Lato-700.woff — Lato, Copyright (c) 2010-2015 tyPoland Lukasz Dziedzic.
+  Licensed under the SIL Open Font License, Version 1.1. https://openfontlicense.org
+
+Source: Google Fonts (https://fonts.google.com). Downloaded for self-hosting so the 3D badge
+does not fetch font files from a third-party CDN at runtime.
